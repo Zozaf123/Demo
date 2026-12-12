@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="dark">
+<title>Restricted preview</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2308090b'/%3E%3Crect x='3' y='7' width='10' height='2' fill='%23d6d3cc'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="bar">
+  <span class="tag"><span class="dot" aria-hidden="true"></span>Private</span>
+  <span class="meta clearance">Clearance: guest</span>
+  <span class="meta" id="utc">UTC --:--:--</span>
+</header>
+
+<main>
+  <section class="hero" id="hero">
+    <p class="kicker">File 07 &middot; cleared for viewing</p>
+    <h1>
+      Write a <span class="redact" tabindex="0"><span>strategy</span></span>.<br>
+      Test it on <span class="redact" tabindex="0"><span>recorded</span></span> markets.<br>
+      Run it inside <span class="redact" tabindex="0"><span>hard limits</span></span>.
+    </h1>
+    <p class="sub">Everything else is withheld until launch. One demonstration has been declassified.</p>
+    <button class="run" id="run" type="button"><span class="cursor" aria-hidden="true"></span>Run the demo</button>
+    <p class="fine">Runs in your browser. Fictional markets. No real money.</p>
+  </section>
+
+  <section class="demo" id="demo" hidden aria-live="polite">
+    <div class="demo-head">
+      <span class="kicker">Demonstration &middot; basket arbitrage</span>
+      <span class="clock" id="simclock">14:00:00</span>
+    </div>
+
+    <div class="grid">
+      <figure class="panel code-panel">
+        <figcaption>strategy <span class="dim">(partially redacted)</span></figcaption>
+        <pre id="code" class="code"></pre>
+      </figure>
+
+      <figure class="panel chart-panel">
+        <figcaption>Cost to buy every outcome, per contract, fees included</figcaption>
+        <svg id="chart" viewBox="0 0 640 300" role="img" aria-label="All-in basket cost over the replay"></svg>
+        <div class="legend">
+          <span><i class="sw sw-line"></i>All-in cost</span>
+          <span><i class="sw sw-pay"></i>Payout $1.00</span>
+          <span><i class="sw sw-trig"></i>Trigger $0.98</span>
+          <span><i class="sw sw-fill"></i>Filled</span>
+          <span><i class="sw sw-miss"></i>Rolled back</span>
+        </div>
+      </figure>
+
+      <div class="panel log-panel">
+        <div class="panel-title">Log</div>
+        <ol class="log" id="log"></ol>
+      </div>
+    </div>
+
+
+    <div class="stats" id="stats">
+      <div><span class="label">Net result</span><span class="value" id="s-net">$0.00</span></div>
+      <div><span class="label">Baskets filled</span><span class="value" id="s-fill">0</span></div>
+      <div><span class="label">Rolled back</span><span class="value" id="s-miss">0</span></div>
+      <div><span class="label">Fees paid</span><span class="value" id="s-fees">$0.00</span></div>
+    </div>
+
+    <div class="after">
+      <button class="run small" id="again" type="button" disabled>Run another day</button>
+      <p class="fine">Simulated on fictional markets. Simulated results do not predict future results. Real markets have less liquidity, more competition and settlement risk.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>Access is by invitation.</span>
+  <span class="dim">Nothing on this page is an offer or a trading record.</span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
